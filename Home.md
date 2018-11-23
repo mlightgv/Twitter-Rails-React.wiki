@@ -1,7 +1,7 @@
 
 ## ProductSearchEngine
 
-Responsible for search and retrieve one or more products based on the product-type and options.
+Responsible for searching for products based on the product-type and options.
 
 Public Methods : 
 
@@ -23,7 +23,7 @@ search(product-type, options = {})
 
 # Parameters: 
 # cart: Array of Hashes
-Responsible for update and show the cart items.
+Responsible for updating and showing the cart items.
 
 Public Methods: 
 
@@ -39,7 +39,7 @@ add_attribute(attribute)
 
 ## PriceCalculator
 
-Responsible for calculating and return the total price.
+Responsible for calculating and returning the total price.
 
 Public Methods: 
 
@@ -56,7 +56,7 @@ Public Methods:
 # Parameters: 
 # cart: Array of Hashes
 
-Responsible for update the cart items orchestrating the ShoppingCart and the ProductSearchEngine objects.
+Responsible for updating the cart items orchestrating the ShoppingCart and the ProductSearchEngine objects.
 
 Public Methods: 
 
@@ -72,7 +72,7 @@ list_items
  
 ## ShoppingCartSummary
 
-Responsible for format and print the result in the console.
+Responsible for formating and printing the result in the console.
 
 Public Methods: 
 
@@ -87,7 +87,7 @@ print_total_price(total_price)
 ```
 ## FileParser
 
-Responsible for validate and parse JSON Files. 
+Responsible for validating and parsing JSON Files. 
 
 Note: It does not validate the JSON Files schema.
 
