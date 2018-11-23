@@ -32,10 +32,12 @@ Public Methods:
 ```ruby 
 # Parameters:
 # product_search_engine: Object
+
 set_search_engine(product_search_engine)
 
 # Parameters:
 # attribute: String
+
 add_attribute(attribute)
 ```
 
@@ -67,9 +69,11 @@ Public Methods:
 # Parameters:
 # products: Array of Hashes
 # attribute: String
+
 update_shopping_cart(products, attribute)
 
 # Return: Array of Hashes
+
 list_items
 ```
  
@@ -82,10 +86,12 @@ Public Methods:
 ```ruby 
 # Parameters:
 # items: Array of Hashes
+
 print_shopping_cart_summary(items)
 
 # Parameters:
 # total_price: String
+
 print_total_price(total_price)
 ```
 ## FileParser
