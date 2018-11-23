@@ -23,7 +23,7 @@ search(product-type, options = {})
 
 ```ruby 
 # Parameters: 
-# cart: Array of Hashes
+# items: Array of Hashes
 ```
 Responsible for updating and showing the cart items.
 
@@ -32,13 +32,11 @@ Public Methods:
 ```ruby 
 # Parameters:
 # product_search_engine: Object
-
-set_search_engine(product_search_engine)
-
-# Parameters:
 # attribute: String
 
-add_attribute(attribute)
+add_attribute(attribute, product_search_engine)
+
+items
 ```
 
 ## PriceCalculator
