@@ -48,9 +48,9 @@ Public Methods:
 ```ruby 
 # Parameters:
 # cart:  Array of Hashes
-
 # Return: string
-# calculate_total_price
+
+calculate_total_price
 ```
 
 ## ShoppingCartFactory
