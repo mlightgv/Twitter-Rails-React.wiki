@@ -55,9 +55,10 @@ calculate_total_price
 
 ## ShoppingCartFactory
 
+```ruby
 # Parameters: 
 # cart: Array of Hashes
-
+```
 Responsible for updating the cart items orchestrating the ShoppingCart and the ProductSearchEngine objects.
 
 Public Methods: 
