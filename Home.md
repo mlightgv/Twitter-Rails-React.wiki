@@ -74,9 +74,11 @@ Note: It does not validate the JSON Files schema.
 Public Methods: 
 
 ```ruby 
-#parameters:
-#file_path: String 
+# Parameters:
+# file_path: String
+
+# Return: Array of Hashes
+
 process!(file_path)
-#return: Array of Hashes
 ```
 
