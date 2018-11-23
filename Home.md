@@ -21,8 +21,10 @@ search(product-type, options = {})
 
 ## ShoppingCart(cart)
 
+```ruby 
 # Parameters: 
 # cart: Array of Hashes
+```
 Responsible for updating and showing the cart items.
 
 Public Methods: 
