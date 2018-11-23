@@ -55,7 +55,7 @@ Public Methods:
 calculate_total_price(cart)
 ```
 
-## ShoppingCartFactory
+## ShoppingCartFactory(cart)
 
 ```ruby
 # Parameters: 
